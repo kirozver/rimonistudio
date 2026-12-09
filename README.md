@@ -2,6 +2,8 @@
 
 Одностраничный сайт студии авторских песен на заказ.
 
+**Живой сайт:** https://kirozver.github.io/rimonistudio/
+
 ## Как открыть
 
 Откройте файл `index.html` в браузере. Сайт полностью статический: сборка и установка зависимостей не нужны.
@@ -9,7 +11,7 @@
 Для локального сервера из корня проекта:
 
 ```powershell
-npx serve rimoni-studio
+npx serve .
 ```
 
 или любой другой статический сервер.
@@ -30,4 +32,6 @@ npx serve rimoni-studio
 
 ## Публикация
 
-Можно загрузить папку `rimoni-studio` целиком на любой статический хостинг: Netlify, Vercel, GitHub Pages, Cloudflare Pages или обычный хостинг с поддержкой HTML.
+Сайт опубликован на GitHub Pages из ветки `main` (папка `/ (root)`): https://kirozver.github.io/rimonistudio/
+
+Обновления достаточно закоммитить в `main` — GitHub Pages пересоберёт сайт автоматически.
